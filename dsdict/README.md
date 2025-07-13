@@ -7,8 +7,13 @@
 #### dsdict (vowel)
 > [기본값]
 
-`y`, `w` 음소의 분류가 vowel로 되어있습니다.
+  - `y`, `w` 음소의 분류가 vowel로 되어있습니다.
 
 #### dsdict (semivowel)
 
-`y`, `w` 음소의 분류가 semivowel로 되어있습니다.
+  - `y`, `w` 음소의 분류가 semivowel로 되어있습니다.
+
+#### dsdict-en
+
+  - English Phonemizer에서 한국어 사용이 가능합니다.
+  - special thanks for @tigermeat
